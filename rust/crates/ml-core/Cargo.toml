@@ -1,0 +1,11 @@
+[package]
+name = "ml-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Streaming log anomaly detection: template mining, isolation forest, autoencoder, EWMA"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+rand.workspace = true
